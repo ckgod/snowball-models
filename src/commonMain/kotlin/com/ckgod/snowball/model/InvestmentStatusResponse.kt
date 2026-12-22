@@ -37,6 +37,6 @@ enum class TradePhase(val displayName: String) {
     FIRST_HALF("전반전"),
     BACK_HALF("후반전"),
     QUARTER_MODE("쿼터모드"),
-    EXHAUSTED("자금소진"),
+    EXHAUSTED("리버스모드"), // 이름은 서버·구버전 앱 호환 때문에 그대로 둔다. v4 에서는 리버스모드를 뜻한다
     UNKNOWN("알 수 없음");
 }
